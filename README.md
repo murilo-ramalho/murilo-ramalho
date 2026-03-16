@@ -7,7 +7,11 @@
 
 ##
 
-<br>
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=murilo-ramalho&layout=compact&theme=dark)
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=murilo-ramalho&hide=contribs,prs&show_icons=true&theme=dark)
+
+##
+
 <div>
   <a href="https://br.linkedin.com/in/murilo-ramalho-da-mata"><img width="15%" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </div>
