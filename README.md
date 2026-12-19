@@ -1,17 +1,32 @@
-### Software Developer Junior
+# Murilo Ramalho
 
-##
+**Backend Software Developer | C# · .NET · AWS**
 
-- Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio em 2020-2022 ETEC Pedro Ferreira Alves
-- Tecnólogo Analize e Desenvolvimento de Sistemas 2023-2024 FATEC Arthur de Azevedo
+I am a software developer from Brazil focused on backend engineering, software architecture, and cloud technologies.
 
-##
+I have professional experience working on business applications, backend services, and system integrations.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=murilo-ramalho&layout=compact&theme=dark)
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=murilo-ramalho&hide=contribs,prs&show_icons=true&theme=dark)
+## Technical Focus
 
-##
+- Backend development with C# and .NET
+- REST API design and development
+- Software architecture and design patterns
+- Relational and NoSQL databases
+- Cloud computing with AWS
+- Docker and containerized environments
 
-<div>
-  <a href="https://br.linkedin.com/in/murilo-ramalho-da-mata"><img width="15%" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-</div>
+## Education
+
+- Degree in Systems Analysis and Development — FATEC Arthur de Azevedo (2023–2024)
+- Technical Degree in Systems Development — ETEC Pedro Ferreira Alves (2020–2022)
+
+## Currently Studying
+
+- Software architecture
+- Cloud infrastructure
+- Distributed systems
+- AWS and Microsoft certification paths
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/murilo-ramalho-da-mata-b162a3226)
