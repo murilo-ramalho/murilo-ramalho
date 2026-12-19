@@ -1,32 +1,39 @@
 # Murilo Ramalho
 
-**Backend Software Developer | C# · .NET · AWS**
+**Desenvolvedor Backend | Engenharia e Arquitetura de Software**
 
-I am a software developer from Brazil focused on backend engineering, software architecture, and cloud technologies.
+Desenvolvedor de software com foco em desenvolvimento backend, arquitetura de sistemas e computação em nuvem.
 
-I have professional experience working on business applications, backend services, and system integrations.
+Possuo experiência profissional no desenvolvimento e manutenção de sistemas empresariais, integração entre serviços e implementação de soluções de software.
 
-## Technical Focus
+## Áreas de atuação
 
-- Backend development with C# and .NET
-- REST API design and development
-- Software architecture and design patterns
-- Relational and NoSQL databases
-- Cloud computing with AWS
-- Docker and containerized environments
+- Desenvolvimento backend;
+- Arquitetura de software;
+- Desenvolvimento e integração de APIs;
+- Modelagem e persistência de dados;
+- Computação em nuvem;
+- Automação de processos.
 
-## Education
+## Tecnologias
 
-- Degree in Systems Analysis and Development — FATEC Arthur de Azevedo (2023–2024)
-- Technical Degree in Systems Development — ETEC Pedro Ferreira Alves (2020–2022)
+| Área | Tecnologias |
+|---|---|
+| Linguagens | C#, SQL |
+| Backend | .NET, ASP.NET Core |
+| Persistência | Entity Framework Core, MongoDB |
+| Infraestrutura | Docker, AWS |
+| Versionamento | Git, GitHub |
 
-## Currently Studying
+## Formação acadêmica
 
-- Software architecture
-- Cloud infrastructure
-- Distributed systems
-- AWS and Microsoft certification paths
+- Tecnólogo em Análise e Desenvolvimento de Sistemas — FATEC Arthur de Azevedo.
+- Técnico em Desenvolvimento de Sistemas — ETEC Pedro Ferreira Alves.
 
-## Contact
+## Desenvolvimento profissional
+
+Atualmente, concentro meus estudos no aprofundamento dos fundamentos de engenharia de software, arquitetura de sistemas distribuídos e tecnologias de computação em nuvem.
+
+## Contato
 
 [LinkedIn](https://www.linkedin.com/in/murilo-ramalho-da-mata-b162a3226)
